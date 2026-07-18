@@ -1,0 +1,112 @@
+40e8240 (HEAD -> main) Initial commit - EnergyX 369 Website
+fed1c99 Deploy v1784286892 - Auto-deploy 11:14:52
+0af9032 Deploy v1784286451 - Auto-deploy 11:07:31
+f94473e Deploy v1784286258 - Auto-deploy 11:04:18
+909d695 Revert "Deploy v1784237957 - Auto-deploy 21:39:17"
+a7516c9 Revert "Deploy v1784284004 - Auto-deploy 10:26:44"
+9050b48 Deploy v1784284004 - Auto-deploy 10:26:44
+b6b7093 Deploy v1784237957 - Auto-deploy 21:39:17
+4776005 Fix: switch pricing highlight from Corporate to Business tier
+0195eed Move add-ons to separate tab alongside SaaS and Enterprise
+4421633 Move add-ons to separate tab alongside SaaS and Enterprise
+6a63d7d Move add-ons to separate tab alongside SaaS and Enterprise
+3f72b17 Hide add-ons in accordion to reduce decision fatigue
+72db622 Highlight Corporate tier in pricing table
+61bc28a Add tooltips, fix case study label contrast, brighten hero visual, simplify form label
+9bd9cf4 Apply heuristic audit: yellow CTA, Business tier highlight, ROI icons, case study bullets, form dropdown, WhatsApp JS fix
+e1bc3d0 Deploy v1784222195 - Auto-deploy 17:16:35
+ae53973 Deploy v1784220496 - Auto-deploy 16:48:16
+c0332ed Remove SAP/Oracle references from Enterprise plan description
+769efab Replace ROI metric: Tutup Buku -> 10x Proses Invoice
+fd388be Update ROI metrics with more relatable language
+c60c896 Replace ROI metrics with defensible, sourced numbers
+edab3e9 Deploy v1784138196 - Auto-deploy 17:56:36
+4ccb0c6 Deploy v1784138085 - Auto-deploy 17:54:45
+45f8826 Deploy v1784137616 - Auto-deploy 17:46:56
+fa0a9d9 Fix Indonesian translation: Pekerja -> Pekerjakan
+82835b9 Deploy v1784135623 - Auto-deploy 17:13:43
+bb179d1 Deploy v1784066202 - Auto-deploy 21:56:42
+c3d7037 Fix .gitignore: remove .env from git tracking to protect credentials
+c5e1915 Deploy v1784060682 - Auto-deploy 20:24:42
+ea6f492 Add mobile navigation, PWA support, and mobile optimizations
+687ac37 Update deploy script to force redeploy on no changes
+b63b525 Update training and consultation descriptions in HTML
+aeb6ba6 Update pricing details in index.html
+86240e3 Refactor options for training and consulting services
+23343fa Update options and button text in index.html
+b105f4a Update consultation button and options text
+00d0492 Fix button alignment in index.html
+c1ad1cc Add button for scheduling assessment/consultation
+a98ed85 Update labels and links in index.html
+4536575 Update training and consultation pricing details
+0e99a8f Update promotional pricing and training session labels
+51e4aa9 Update pricing styles in index.html
+b6065e5 Update training session pricing display
+75eb44d Fix HTML comment syntax and update pricing display
+604c28b Update service offerings and pricing details
+8836c2f Add promo labels to billing plans in index.html
+66eb9c0 Update billing period labels in index.html
+72b90dc Revise annual billing details in index.html
+4a9223f Update billing display style in index.html
+5bb0dde Update AI agent skills catalog heading and billing info
+ca8e19d Correct plan-billed div structure
+886ebe4 Modify Starter plan pricing display
+190b8bf Fix HTML formatting for price display
+d21cbce Update pricing and labels in index.html
+d0e0c5a Add original price to Starter plan in index.html
+abe13fd Add AI employee skills section and remove old section
+76f221e Clarify pricing details and remove hidden fees
+1610b3b Translate navigation and metric texts to Indonesian
+63e26df Update navigation and content in index.html
+5b460c6 Revise index.html for content and styling updates
+3ead948 Update index.html with new descriptions and metrics
+61d4451 Update meta description and stylesheet version
+8297311 Update meta description and stylesheet version
+8420d1c Update AI agents grid to 4 columns
+0923d14 Update meta description and stylesheet version
+60c4acb Refactor table and badge styles for better layout
+9da2907 Update fmt.Println message from 'Hello' to 'Goodbye'
+2b05387 Refactor styles for layout and typography enhancements
+a4ad145 Update meta descriptions and content in index.html
+bc568b0 Update index.html for stylesheet and content adjustments
+9b1a36d Add newline at end of index.html
+139c3e7 Update print statement from 'Hello' to 'Goodbye'
+e1399f7 Update print statement from 'Hello' to 'Goodbye'
+6783635 Revise index.html with updates and enhancements
+64a4120 Update stylesheet version and modify button actions
+73bc8da Refactor styles and update responsive design
+82aaaa6 Update stylesheet link and clean up comments
+8d38d00 Fix media query closing brace in styles.css
+b3d5c4d Add styles for emotional quote and video container
+ec7e232 Update print statement from 'Hello' to 'Goodbye'
+fa56e7f Update hero title to 'AI Powered ERP'
+e53dffe Update title to reflect AI capabilities
+be05c76 Revise HTML content for clarity and consistency
+982397f Revise training and consultation pricing
+93a15a2 Modify meta tags and logo alt text
+2254c27 Revise title and meta descriptions in index.html
+13162f7 Revamp footer section with new styles and content
+541bfeb Remove unused comments and add add-ons section
+bfdf0b3 Refactor styles for pricing and trust bar sections
+b624aa9 Refactor pricing section with tabbed UI
+7069e43 Update pricing details and remove trust bar comments
+38a8f0f Uncomment logo image in header
+2df5a9f Add files via upload
+9fc4340 Update index.html
+082fa86 Add files via upload
+72177f4 Enhance navigation button styles and add trust bar
+d503e55 Reorganize sections and update navigation links
+28502ba Refactor CSS for improved readability and structure
+52ed52a Refactor index.html for improved structure and content
+73acbae Update CTA colors to corporate blue
+5904ea7 Update logo colors and add comments in index.html
+afd195d Refactor bento box styles and layout
+6a8753a Update logo colors and navigation links in index.html
+1746edc Refactor styles for brand alignment and UI improvements
+7bb030e Change greeting from 'Hello World' to 'Goodbye World'
+1db91e7 Revise styles for UI/UX improvements and responsiveness
+6721dcd Update index.html
+125400c Revise hero text and update pricing information
+6c1c29c Revise meta tags and hero section content
+8b5dc73 Initial EnergyX 369 website with logo-derived color scheme
+afe3652 Initial EnergyX 369 website
