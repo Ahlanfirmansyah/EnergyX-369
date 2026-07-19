@@ -1,7 +1,7 @@
-const CACHE_NAME = 'energyx-cache-v6.4';
+const CACHE_NAME = 'energyx-cache-v8.0'; 
 const ASSETS_TO_CACHE = [
   '/',
-  'styles.css?v=6.4',
+  'styles.css?v=8.0', 
   'assets/favicon.ico',
   'assets/EnrgyX-logo.png',
   'assets/logo.webp'
@@ -11,14 +11,19 @@ self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
       return cache.addAll(ASSETS_TO_CACHE);
-    }).catch(() => {
-      // Silently fail if some assets can't be cached
-    })
+    }).catch(() => {})
   );
   self.skipWaiting();
 });
 
 self.addEventListener('fetch', (event) => {
+  if (event.request.mode === 'navigate') {
+    event.respondWith(
+      fetch(event.request).catch(() => caches.match(event.request))
+    );
+    return;
+  }
+
   event.respondWith(
     caches.match(event.request).then((response) => {
       if (response) {
