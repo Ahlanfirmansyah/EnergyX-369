@@ -132,6 +132,10 @@
         </symbol>
     </svg>
 
+    <!-- ============================================= -->
+    <!-- HEADER -->
+    <!-- ============================================= -->
+
     <header class="header">
         <nav class="nav container">
             <a href="#hero" class="nav-logo" aria-label="Beranda EnergyX">
@@ -155,111 +159,125 @@
         </nav>
     </header>
 
-    <main>
-        <section class="hero" id="hero">
-    <div class="container hero-inner">
-        <div class="hero-content">
-            <!-- Badge -->
-            <div
-                style="display:inline-flex;align-items:center;gap:0.5rem;background:var(--color-surface);padding:0.3rem 1rem;border-radius:var(--radius-full);margin-bottom:1rem;font-size:0.75rem;font-weight:600;color:var(--color-text-muted);">
-                <span style="width:6px;height:6px;border-radius:50%;background:#10B981;display:inline-block;"></span>
-                AI Pertama untuk Enterprise
-            </div>
+    <!-- ============================================= -->
+    <!-- SIDEBAR NAVIGATION - Mobile -->
+    <!-- ============================================= -->
 
-            <h1 class="hero-title">
-                Pekerjakan Karyawan AI pertama Anda dalam hitungan hari. <span class="accent-highlight">Skalakan
-                    secara bertahap.</span>
-            </h1>
-            <p class="hero-desc">
-                EnergyX 369 mengintegrasikan mesin ERP dengan Agen AI yang dapat merampingkan tugas
-                repetitif—mulai dari ekstraksi data <em>invoice</em> hingga penyusunan draf pelaporan—secara
-                aman dan terpantau.
-            </p>
-            <div class="hero-quote">
-                Setiap jam yang dihabiskan untuk pekerjaan administratif adalah jam yang tidak digunakan untuk menciptakan nilai bagi pelanggan.
-            </div>
-            <br>
-
-            <div class="hero-actions">
-                <a href="#demo" class="btn btn-primary btn-lg">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                        stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
-                        style="margin-right:8px;">
-                        <polygon points="5 3 19 12 5 21 5 3" />
-                    </svg>
-                    Lihat Cara Kerja Sistem
-                </a>
-                <a href="#contact" class="btn btn-secondary btn-lg">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                        style="margin-right:8px;">
-                        <rect x="2" y="4" width="20" height="16" rx="2" />
-                        <path d="M22 7l-8.97 5.7a1.94 1.94 0 01-2.06 0L2 7" />
-                    </svg>
-                    Jadwalkan Asesmen
-                </a>
-            </div>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <span class="sidebar-logo">EnergyX <span class="logo-sub">369</span></span>
+            <button class="sidebar-close" id="sidebarClose" aria-label="Close menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
         </div>
-
-        <div class="hero-visual">
-            <div class="hero-visual-header">
-                <span class="hero-visual-icon"></span>
-                <span class="hero-visual-title"><strong>RANI</strong> (Finance AI Agent) sedang memproses...</span>
-                <span style="margin-left:auto;display:flex;gap:3px;">
-                    <span style="width:6px;height:6px;border-radius:50%;background:#10B981;display:inline-block;"></span>
-                    <span style="width:6px;height:6px;border-radius:50%;background:#10B981;display:inline-block;animation:pulse-dot 1.5s ease-in-out infinite;"></span>
-                    <span style="width:6px;height:6px;border-radius:50%;background:#10B981;display:inline-block;animation:pulse-dot 1.5s ease-in-out infinite 0.3s;"></span>
-                </span>
-            </div>
-            <div class="hero-chat">
-                <div class="chat-row chat-row-user">
-                    <div class="chat-bubble chat-user">
-                        Tolong bantu rekonsiliasi data mutasi bank hari ini dengan invoice masuk minggu lalu.
-                    </div>
-                    <span class="chat-label">Anda</span>
-                </div>
-
-                <div class="chat-row chat-row-ai">
-                    <div class="chat-bubble chat-ai">
-                        <strong> Analisis selesai.</strong><br><br>
-                        142 transaksi berhasil dicocokkan dengan data sistem ✅.<br>
-                        <br><hr>
-                        <br>
-                        
-                        ⚠️ Ditemukan 3 anomali perbedaan nominal⚠️. <br>
-                         Draf catatan koreksi telah disiapkan untuk Anda tinjau.
-                    </div>
-                </div>
-
-                <div class="chat-row chat-row-ai">
-                    <div class="chat-bubble chat-ai" style="display:flex;align-items:center;gap:0.5rem;">
-                        <span style="display:flex;gap:3px;">
-                            <span style="width:6px;height:6px;border-radius:50%;background:#9298A2;display:inline-block;animation:typingBounce 1.4s ease-in-out infinite;"></span>
-                            <span style="width:6px;height:6px;border-radius:50%;background:#9298A2;display:inline-block;animation:typingBounce 1.4s ease-in-out infinite 0.2s;"></span>
-                            <span style="width:6px;height:6px;border-radius:50%;background:#9298A2;display:inline-block;animation:typingBounce 1.4s ease-in-out infinite 0.4s;"></span>
-                        </span>
-                    </div>
-                    <span class="chat-label">Rani</span>
-                </div>
-            </div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li><a href="#demo" class="sidebar-link">Demo Operasional</a></li>
+                <li><a href="#cases" class="sidebar-link">Use-case Nyata</a></li>
+                <li><a href="#ai-employee" class="sidebar-link">Keahlian Agen AI</a></li>
+                <li><a href="#pricing" class="sidebar-link">Investasi</a></li>
+                <li><a href="#contact" class="btn btn-primary sidebar-cta">Jadwalkan Asesmen</a></li>
+            </ul>
+        </nav>
+        <div class="sidebar-footer">
+            <p>&copy; 2026 EnergyX 369</p>
         </div>
     </div>
-</section>
 
-<style>
-    @keyframes pulse-dot {
-        0%, 100% { opacity: 1; transform: scale(1); }
-        50% { opacity: 0.3; transform: scale(0.85); }
-    }
+    <!-- ============================================= -->
+    <!-- MAIN CONTENT -->
+    <!-- ============================================= -->
 
-    @keyframes typingBounce {
-        0%, 60%, 100% { transform: translateY(0); opacity: 0.4; }
-        30% { transform: translateY(-5px); opacity: 1; }
-    }
-</style>
-        
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="container hero-inner">
+                <div class="hero-content">
+                    <div
+                        style="display:inline-flex;align-items:center;gap:0.5rem;background:var(--color-surface);padding:0.3rem 1rem;border-radius:var(--radius-full);margin-bottom:1rem;font-size:0.75rem;font-weight:600;color:var(--color-text-muted);">
+                        <span style="width:6px;height:6px;border-radius:50%;background:#10B981;display:inline-block;"></span>
+                        AI Pertama untuk Enterprise
+                    </div>
+                    <h1 class="hero-title">
+                        Pekerjakan Karyawan AI pertama Anda dalam hitungan hari. <span class="accent-highlight">Skalakan secara bertahap.</span>
+                    </h1>
+                    <p class="hero-desc">
+                        EnergyX 369 mengintegrasikan mesin ERP dengan Agen AI yang dapat merampingkan tugas
+                        repetitif—mulai dari ekstraksi data <em>invoice</em> hingga penyusunan draf pelaporan—secara
+                        aman dan terpantau.
+                    </p>
+                    <div class="hero-quote">
+                        Setiap jam yang dihabiskan untuk pekerjaan administratif adalah jam yang tidak digunakan untuk menciptakan nilai bagi pelanggan.
+                    </div>
+                    <br>
+                    <div class="hero-actions">
+                        <a href="#demo" class="btn btn-primary btn-lg">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+                                style="margin-right:8px;">
+                                <polygon points="5 3 19 12 5 21 5 3" />
+                            </svg>
+                            Lihat Cara Kerja Sistem
+                        </a>
+                        <a href="#contact" class="btn btn-secondary btn-lg">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                style="margin-right:8px;">
+                                <rect x="2" y="4" width="20" height="16" rx="2" />
+                                <path d="M22 7l-8.97 5.7a1.94 1.94 0 01-2.06 0L2 7" />
+                            </svg>
+                            Jadwalkan Asesmen
+                        </a>
+                    </div>
+                </div>
 
+                <div class="hero-visual">
+                    <div class="hero-visual-header">
+                        <span class="hero-visual-icon"></span>
+                        <span class="hero-visual-title"><strong>RANI</strong> (Finance AI Agent) sedang memproses...</span>
+                        <span style="margin-left:auto;display:flex;gap:3px;">
+                            <span style="width:6px;height:6px;border-radius:50%;background:#10B981;display:inline-block;"></span>
+                            <span style="width:6px;height:6px;border-radius:50%;background:#10B981;display:inline-block;animation:pulse-dot 1.5s ease-in-out infinite;"></span>
+                            <span style="width:6px;height:6px;border-radius:50%;background:#10B981;display:inline-block;animation:pulse-dot 1.5s ease-in-out infinite 0.3s;"></span>
+                        </span>
+                    </div>
+                    <div class="hero-chat">
+                        <div class="chat-row chat-row-user">
+                            <div class="chat-bubble chat-user">
+                                Tolong bantu rekonsiliasi data mutasi bank hari ini dengan invoice masuk minggu lalu.
+                            </div>
+                            <span class="chat-label">Anda</span>
+                        </div>
+                        <div class="chat-row chat-row-ai">
+                            <div class="chat-bubble chat-ai">
+                                <strong>Analisis selesai.</strong><br><br>
+                                142 transaksi berhasil dicocokkan dengan data sistem ✅.<br>
+                                <br><hr><br>
+                                ⚠️ Ditemukan 3 anomali perbedaan nominal⚠️. <br>
+                                Draf catatan koreksi telah disiapkan untuk Anda tinjau.
+                            </div>
+                            <span class="chat-label">Rani</span>
+                        </div>
+                        <div class="chat-row chat-row-ai">
+                            <div class="chat-bubble chat-ai" style="display:flex;align-items:center;gap:0.5rem;">
+                                <span style="display:flex;gap:3px;">
+                                    <span style="width:6px;height:6px;border-radius:50%;background:#9298A2;display:inline-block;animation:typingBounce 1.4s ease-in-out infinite;"></span>
+                                    <span style="width:6px;height:6px;border-radius:50%;background:#9298A2;display:inline-block;animation:typingBounce 1.4s ease-in-out infinite 0.2s;"></span>
+                                    <span style="width:6px;height:6px;border-radius:50%;background:#9298A2;display:inline-block;animation:typingBounce 1.4s ease-in-out infinite 0.4s;"></span>
+                                </span>
+                            </div>
+                            <span class="chat-label">Rani</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
+        <!-- ROI Metrics -->
         <div class="roi-metrics-bar">
             <div class="container roi-flex">
                 <div class="roi-item">
@@ -286,12 +304,12 @@
                     <span class="roi-label">Approval Lebih Cepat*</span>
                 </div>
             </div>
-            <div class="container" style="text-align: center; margin-top: 1rem; opacity: 0.55; font-size: 0.7rem;">
-                *Berdasarkan data pelanggan kami dan riset McKinsey (2023), Gartner (2024), serta Salesforce Agentforce
-                (2024). Angka aktual bisa berbeda tergantung kondisi bisnis masing-masing.
+            <div class="container" style="text-align:center;margin-top:1rem;opacity:0.55;font-size:0.7rem;">
+                *Berdasarkan data pelanggan kami dan riset McKinsey (2023), Gartner (2024), serta Salesforce Agentforce (2024).
             </div>
         </div>
 
+        <!-- Demo Section -->
         <section class="section-padding section-bg" id="demo">
             <div class="container">
                 <div class="section-header">
@@ -299,18 +317,15 @@
                     <h2>Lihat Platform Bekerja</h2>
                     <p>Saksikan bagaimana Agen AI mengeksekusi instruksi alur kerja bisnis.</p>
                 </div>
-
                 <div class="demo-video-card"
                     style="max-width:900px;margin:0 auto;border-radius:var(--radius-lg);overflow:hidden;background:var(--color-bg-card);border:1px solid var(--color-border);box-shadow:var(--shadow-md);">
                     <div style="position:relative;background:var(--color-dark);">
-                        <!-- Badge Live -->
                         <div
                             style="position:absolute;top:1rem;left:1rem;z-index:10;background:rgba(0,0,0,0.7);color:#FFF;padding:0.2rem 0.8rem;border-radius:var(--radius-full);font-size:0.65rem;font-weight:700;display:flex;align-items:center;gap:0.4rem;border:1px solid rgba(255,255,255,0.1);">
                             <span
                                 style="width:6px;height:6px;border-radius:50%;background:#EF4444;display:inline-block;animation:livePulse 1.5s ease-in-out infinite;"></span>
                             LIVE
                         </div>
-
                         <div class="video-container">
                             <iframe src="https://www.youtube.com/embed/is93cRmo3DI" title="Demonstrasi AI EnergyX"
                                 frameborder="0"
@@ -320,33 +335,17 @@
                         </div>
                     </div>
                 </div>
+            </div>
         </section>
 
-        <style>
-            @keyframes livePulse {
-
-                0%,
-                100% {
-                    opacity: 1;
-                    transform: scale(1);
-                }
-
-                50% {
-                    opacity: 0.3;
-                    transform: scale(0.7);
-                }
-            }
-        </style>
-
+        <!-- Cases Section -->
         <section class="section-padding section-surface" id="cases">
             <div class="container">
                 <div class="section-header">
                     <span class="section-eyebrow">USE-CASE DUNIA NYATA</span>
                     <h2>Transformasi Lintas Departemen</h2>
-                    <p>Kami secara aktif mengotomatisasi proses bisnis yang membebani tim di berbagai sektor industri.
-                    </p>
+                    <p>Kami secara aktif mengotomatisasi proses bisnis yang membebani tim di berbagai sektor industri.</p>
                 </div>
-
                 <div class="uniform-grid">
                     <div class="uniform-card">
                         <div class="uniform-card-main">
@@ -356,13 +355,10 @@
                             <div class="case-highlight-label">Pengurangan Food Waste</div>
                         </div>
                         <div class="uniform-card-desc">
-                            <div class="case-challenge"><strong>Tantangan:</strong> Pembelian berlebih memicu limbah
-                                bahan baku segar. Kekurangan stok menghilangkan pendapatan harian.</div>
-                            <div class="case-solution">✅ AI analisis POS harian → menyusun otomatis draf Purchase Order.
-                                Arus kas aman, <strong>limbah bahan baku turun 35%</strong>.</div>
+                            <div class="case-challenge"><strong>Tantangan:</strong> Pembelian berlebih memicu limbah bahan baku segar.</div>
+                            <div class="case-solution">✅ AI analisis POS harian → menyusun otomatis draf Purchase Order. <strong>Limbah bahan baku turun 35%</strong>.</div>
                         </div>
                     </div>
-
                     <div class="uniform-card">
                         <div class="uniform-card-main">
                             <span class="uniform-tag">FINANCE / HOLDING COMPANY</span>
@@ -371,16 +367,10 @@
                             <div class="case-highlight-label">Lebih Cepat Tutup Buku</div>
                         </div>
                         <div class="uniform-card-desc">
-                            <div class="case-challenge"><strong>Tantangan:</strong> Holding menghabiskan hingga
-                                <strong>14 hari kerja</strong> per bulan untuk konsolidasi laporan keuangan
-                                antar-perusahaan.
-                            </div>
-                            <div class="case-solution">✅ Agen AI Finance merekonsiliasi transaksi masuk setiap malam.
-                                <strong>Tutup buku 2 hari kerja</strong>. Tanpa lembur tim akuntansi.
-                            </div>
+                            <div class="case-challenge"><strong>Tantangan:</strong> Holding menghabiskan hingga <strong>14 hari kerja</strong> per bulan.</div>
+                            <div class="case-solution">✅ Agen AI Finance merekonsiliasi transaksi setiap malam. <strong>Tutup buku 2 hari kerja</strong>.</div>
                         </div>
                     </div>
-
                     <div class="uniform-card">
                         <div class="uniform-card-main">
                             <span class="uniform-tag">CRM / DISTRIBUTOR B2B</span>
@@ -389,13 +379,10 @@
                             <div class="case-highlight-label">Lebih Cepat Penawaran</div>
                         </div>
                         <div class="uniform-card-desc">
-                            <div class="case-challenge"><strong>Tantangan:</strong> Tim Sales kehilangan deal karena
-                                lambatnya persetujuan diskon berjenjang dan penyusunan draf dokumen penawaran.</div>
-                            <div class="case-solution">✅ Agen CRM otomatis rantai approval + merakit Quotation dalam
-                                hitungan menit. <strong>Win rate meningkat signifikan</strong>.</div>
+                            <div class="case-challenge"><strong>Tantangan:</strong> Tim Sales kehilangan deal karena lambatnya persetujuan.</div>
+                            <div class="case-solution">✅ Agen CRM otomatis rantai approval + merakit Quotation dalam hitungan menit.</div>
                         </div>
                     </div>
-
                     <div class="uniform-card">
                         <div class="uniform-card-main">
                             <span class="uniform-tag">HRMS / MANUFAKTUR</span>
@@ -404,26 +391,22 @@
                             <div class="case-highlight-label">Lebih Cepat Payroll</div>
                         </div>
                         <div class="uniform-card-desc">
-                            <div class="case-challenge"><strong>Tantangan:</strong> Ribuan buruh shift mengalami
-                                bottleneck administratif: rekap jam lembur, PPh 21 TER, BPJS memakan <strong>5 hari
-                                    kerja</strong>.</div>
-                            <div class="case-solution">✅ Absensi geolokasi otomatis → proses payroll selesai dan
-                                disetujui dalam <strong>4 jam operasional</strong>. Dari 5 hari jadi 4 jam.</div>
+                            <div class="case-challenge"><strong>Tantangan:</strong> Ribuan buruh shift memakan <strong>5 hari kerja</strong>.</div>
+                            <div class="case-solution">✅ Absensi geolokasi otomatis → proses payroll selesai dalam <strong>4 jam operasional</strong>.</div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- AI Agents Section -->
         <section class="section-padding section-surface section-bordered" id="ai-employee">
             <div class="container">
                 <div class="section-header">
                     <span class="section-eyebrow">KEAHLIAN AGEN AI</span>
                     <h2>Katalog Keahlian Agen AI Siap Pakai</h2>
-                    <p>Sistem kami dapat difokuskan pada departemen tertentu yang paling membutuhkan otomatisasi, di
-                        atas fondasi data yang seragam.</p>
+                    <p>Sistem kami dapat difokuskan pada departemen tertentu yang paling membutuhkan otomatisasi.</p>
                 </div>
-
                 <div class="ai-agents-grid">
                     <div class="agent-card">
                         <div class="agent-header">
@@ -431,75 +414,49 @@
                             <h3>Financial Control</h3>
                         </div>
                         <ul class="agent-skills">
-                            <li><svg width="16" height="16">
-                                    <use href="#icon-check"></use>
-                                </svg> Ekstraksi data tagihan (OCR) & validasi</li>
-                            <li><svg width="16" height="16">
-                                    <use href="#icon-check"></use>
-                                </svg> Identifikasi otomatis mutasi bank</li>
-                            <li><svg width="16" height="16">
-                                    <use href="#icon-check"></use>
-                                </svg> Konsolidasi laporan multi-entitas</li>
+                            <li><svg width="16" height="16"><use href="#icon-check"></use></svg> Ekstraksi data tagihan (OCR) & validasi</li>
+                            <li><svg width="16" height="16"><use href="#icon-check"></use></svg> Identifikasi otomatis mutasi bank</li>
+                            <li><svg width="16" height="16"><use href="#icon-check"></use></svg> Konsolidasi laporan multi-entitas</li>
                         </ul>
                     </div>
-
                     <div class="agent-card">
                         <div class="agent-header">
                             <div class="agent-avatar">Logi</div>
                             <h3>Supply Chain</h3>
                         </div>
                         <ul class="agent-skills">
-                            <li><svg width="16" height="16">
-                                    <use href="#icon-check"></use>
-                                </svg> Prediksi tren pergerakan stok harian</li>
-                            <li><svg width="16" height="16">
-                                    <use href="#icon-check"></use>
-                                </svg> Menyusun draf dokumen Purchase Order</li>
-                            <li><svg width="16" height="16">
-                                    <use href="#icon-check"></use>
-                                </svg> Analisis perbandingan harga vendor</li>
+                            <li><svg width="16" height="16"><use href="#icon-check"></use></svg> Prediksi tren pergerakan stok harian</li>
+                            <li><svg width="16" height="16"><use href="#icon-check"></use></svg> Menyusun draf dokumen Purchase Order</li>
+                            <li><svg width="16" height="16"><use href="#icon-check"></use></svg> Analisis perbandingan harga vendor</li>
                         </ul>
                     </div>
-
                     <div class="agent-card">
                         <div class="agent-header">
                             <div class="agent-avatar">Rev</div>
                             <h3>Sales & CRM</h3>
                         </div>
                         <ul class="agent-skills">
-                            <li><svg width="16" height="16">
-                                    <use href="#icon-check"></use>
-                                </svg> Otomatisasi draf dokumen Quotation</li>
-                            <li><svg width="16" height="16">
-                                    <use href="#icon-check"></use>
-                                </svg> Pemantauan status pipeline prospek</li>
-                            <li><svg width="16" height="16">
-                                    <use href="#icon-check"></use>
-                                </svg> Eskalasi persetujuan diskon penjualan</li>
+                            <li><svg width="16" height="16"><use href="#icon-check"></use></svg> Otomatisasi draf dokumen Quotation</li>
+                            <li><svg width="16" height="16"><use href="#icon-check"></use></svg> Pemantauan status pipeline prospek</li>
+                            <li><svg width="16" height="16"><use href="#icon-check"></use></svg> Eskalasi persetujuan diskon penjualan</li>
                         </ul>
                     </div>
-
                     <div class="agent-card">
                         <div class="agent-header">
                             <div class="agent-avatar">Tal</div>
                             <h3>Human Capital</h3>
                         </div>
                         <ul class="agent-skills">
-                            <li><svg width="16" height="16">
-                                    <use href="#icon-check"></use>
-                                </svg> Rekapitulasi absensi & jam lembur</li>
-                            <li><svg width="16" height="16">
-                                    <use href="#icon-check"></use>
-                                </svg> Asisten FAQ internal untuk karyawan</li>
-                            <li><svg width="16" height="16">
-                                    <use href="#icon-check"></use>
-                                </svg> Pemilahan awal (Screening) CV</li>
+                            <li><svg width="16" height="16"><use href="#icon-check"></use></svg> Rekapitulasi absensi & jam lembur</li>
+                            <li><svg width="16" height="16"><use href="#icon-check"></use></svg> Asisten FAQ internal untuk karyawan</li>
+                            <li><svg width="16" height="16"><use href="#icon-check"></use></svg> Pemilahan awal (Screening) CV</li>
                         </ul>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- Pricing Section -->
         <section class="section-padding section-bg" id="pricing">
             <div class="container">
                 <div class="section-header">
@@ -507,13 +464,11 @@
                     <h2>Skema Harga yang Transparan</h2>
                     <p>Tanpa biaya lisensi per pengguna dan tanpa biaya terselubung lainnya.</p>
                 </div>
-
                 <div class="pricing-tabs">
                     <button class="tab-btn active" data-target="tab-sme">Layanan Cloud Terkelola (SaaS)</button>
                     <button class="tab-btn" data-target="tab-large">Lisensi Permanen (Enterprise)</button>
                     <button class="tab-btn" data-target="tab-addons">Layanan Tambahan (Add-ons)</button>
                 </div>
-
                 <div class="tab-content active" id="tab-sme">
                     <div class="table-responsive">
                         <table class="enterprise-table">
@@ -524,51 +479,40 @@
                                         <div class="plan-spacer"></div>
                                         <div class="plan-name">Starter</div>
                                         <div class="plan-price">Rp 3 Jt<span class="period">/bulan</span></div>
-                                        <div class="plan-billed">Promo: <del>Rp 36 Jt</del> &nbsp;<strong>Rp 30
-                                                Jt</strong>/tahun</div>
+                                        <div class="plan-billed">Promo: <del>Rp 36 Jt</del> <strong>Rp 30 Jt</strong>/tahun</div>
                                     </th>
                                     <th scope="col">
                                         <div class="plan-spacer"></div>
                                         <div class="plan-name">Business</div>
                                         <div class="plan-price">Rp 6 Jt<span class="period">/bulan</span></div>
-                                        <div class="plan-billed">Promo: <del>Rp 72 Jt</del> &nbsp;<strong>Rp 60
-                                                Jt</strong>/tahun</div>
+                                        <div class="plan-billed">Promo: <del>Rp 72 Jt</del> <strong>Rp 60 Jt</strong>/tahun</div>
                                     </th>
                                     <th class="highlight-col plan-business" scope="col">
                                         <div class="plan-badge plan-badge-popular">⭐ Paling Ideal</div>
                                         <div class="plan-name">Corporate</div>
                                         <div class="plan-price">Rp 9 Jt<span class="period">/bulan</span></div>
-                                        <div class="plan-billed">Promo: <del>Rp 100 Jt</del> &nbsp;<strong>Rp 90
-                                                Jt</strong>/tahun</div>
+                                        <div class="plan-billed">Promo: <del>Rp 100 Jt</del> <strong>Rp 90 Jt</strong>/tahun</div>
                                     </th>
                                 </tr>
                             </thead>
                             <tbody>
                                 <tr>
-                                    <td class="text-left"><strong>Core Platform (ERP/CRM/SCM/HRMS)</strong><span
-                                            class="tooltip-trigger"
-                                            aria-label="Platform inti yang mencakup modul ERP, CRM, Supply Chain, dan HRMS">?</span>
-                                    </td>
+                                    <td class="text-left"><strong>Core Platform (ERP/CRM/SCM/HRMS)</strong><span class="tooltip-trigger" aria-label="Platform inti yang mencakup modul ERP, CRM, Supply Chain, dan HRMS">?</span></td>
                                     <td><strong>1 Pilihan Core Platform</strong></td>
                                     <td><strong>2 Pilihan Core Platform</strong></td>
-                                    <td class="highlight-col plan-corporate-row"><strong>Seluruh Core Platform</strong>
-                                    </td>
+                                    <td class="highlight-col plan-corporate-row"><strong>Seluruh Core Platform</strong></td>
                                 </tr>
                                 <tr>
                                     <td class="text-left"><strong>Keahlian AI Agen</strong></td>
                                     <td><strong>3 Keahlian Agen AI</strong></td>
                                     <td><strong>6 Keahlian AI</strong></td>
-                                    <td class="highlight-col plan-corporate-row"><strong>9 Keahlian Agen AI</strong>
-                                    </td>
+                                    <td class="highlight-col plan-corporate-row"><strong>9 Keahlian Agen AI</strong></td>
                                 </tr>
                                 <tr>
-                                    <td class="text-left"><strong>Kuota Token AI</strong><span class="tooltip-trigger"
-                                            aria-label="Satu token AI setara dengan satu panggilan ke model AI. 3 Juta token memproses sekitar 5.000 halaman invoice per bulan">?</span>
-                                    </td>
+                                    <td class="text-left"><strong>Kuota Token AI</strong><span class="tooltip-trigger" aria-label="Satu token AI setara dengan satu panggilan ke model AI.">?</span></td>
                                     <td><strong>3 Juta Token / bln</strong></td>
                                     <td><strong>6 Juta Token / bln</strong></td>
-                                    <td class="highlight-col plan-corporate-row"><strong>9 Juta Token / bln</strong>
-                                    </td>
+                                    <td class="highlight-col plan-corporate-row"><strong>9 Juta Token / bln</strong></td>
                                 </tr>
                                 <tr>
                                     <td class="text-left"><strong>Pelatihan Online</strong></td>
@@ -586,22 +530,18 @@
                                     <td class="text-left"><strong>Dukungan Teknis (SLA)</strong></td>
                                     <td><strong>Standar Dukungan Jam Kerja</strong></td>
                                     <td><strong>Standar Dukungan Jam Kerja</strong></td>
-                                    <td class="highlight-col plan-corporate-row"><strong>Respons Insiden Kritis &lt; 3
-                                            Jam</strong></td>
+                                    <td class="highlight-col plan-corporate-row"><strong>Respons Insiden Kritis &lt; 3 Jam</strong></td>
                                 </tr>
                                 <tr>
                                     <td></td>
                                     <td><a href="#contact" class="btn btn-outline-light btn-full">Pilih Starter</a></td>
-                                    <td><a href="#contact" class="btn btn-outline-light btn-full">Pilih Business</a>
-                                    </td>
-                                    <td class="highlight-col plan-corporate-row"><a href="#contact"
-                                            class="btn btn-primary btn-full plan-corporate-cta">Pilih Corporate</a></td>
+                                    <td><a href="#contact" class="btn btn-outline-light btn-full">Pilih Business</a></td>
+                                    <td class="highlight-col plan-corporate-row"><a href="#contact" class="btn btn-primary btn-full plan-corporate-cta">Pilih Corporate</a></td>
                                 </tr>
                             </tbody>
                         </table>
                     </div>
                 </div>
-
                 <div class="tab-content" id="tab-addons">
                     <div class="add-ons-wrapper">
                         <h4 class="add-ons-wrapper-title">Layanan Tambahan (Add-ons)</h4>
@@ -611,75 +551,57 @@
                                 <tbody>
                                     <tr>
                                         <td class="text-left"><strong>Kuota Token AI</strong></td>
-                                        <td class="text-left">Promo: <del>Rp 90.000</del> &nbsp;<strong>Rp
-                                                30.000</strong> / 1 Juta Token</td>
+                                        <td class="text-left">Promo: <del>Rp 90.000</del> <strong>Rp 30.000</strong> / 1 Juta Token</td>
                                     </tr>
                                     <tr>
                                         <td class="text-left"><strong>Pelatihan Online</strong></td>
-                                        <td class="text-left">Promo: <del>Rp 1.800.000</del> &nbsp;<strong>Rp
-                                                600.000</strong> / Sesi @3 Jam</td>
+                                        <td class="text-left">Promo: <del>Rp 1.800.000</del> <strong>Rp 600.000</strong> / Sesi @3 Jam</td>
                                     </tr>
                                     <tr>
                                         <td class="text-left"><strong>Konsultasi Online</strong></td>
-                                        <td class="text-left">Promo: <del>Rp 2.700.000</del> &nbsp;<strong>Rp
-                                                900.000</strong> / Jam</td>
+                                        <td class="text-left">Promo: <del>Rp 2.700.000</del> <strong>Rp 900.000</strong> / Jam</td>
                                     </tr>
                                     <tr>
                                         <td class="text-left"><strong>Konsultasi/Pelatihan Offline</strong></td>
-                                        <td><a href="#contact"
-                                                class="btn btn-primary btn-full enterprise-action-cta">Jadwalkan</a>
-                                        </td>
+                                        <td><a href="#contact" class="btn btn-primary btn-full enterprise-action-cta">Jadwalkan</a></td>
                                     </tr>
                                 </tbody>
                             </table>
                         </div>
                     </div>
                 </div>
-
                 <div class="tab-content" id="tab-large">
                     <div class="enterprise-card enterprise-card-highlighted">
                         <div class="enterprise-info">
                             <span class="section-eyebrow eyebrow-invert">LISENSI PERMANEN (CAPEX)</span>
                             <h3>Enterprise Custom Architecture</h3>
-                            <p>Hak kepemilikan atas arsitektur sistem pada pusat data internal (<em>On-Premise</em>)
-                                perusahaan Anda sendiri dengan isolasi data tingkat tinggi.</p>
+                            <p>Hak kepemilikan atas arsitektur sistem pada pusat data internal (<em>On-Premise</em>) perusahaan Anda sendiri.</p>
                             <ul class="enterprise-features">
-                                <li><svg width="16" height="16">
-                                        <use href="#icon-check"></use>
-                                    </svg> Tanpa Batas Pengguna (No Per-User License)</li>
-                                <li><svg width="16" height="16">
-                                        <use href="#icon-check"></use>
-                                    </svg> Akses Modifikasi Sumber Kode (Code Ownership)</li>
-                                <li><svg width="16" height="16">
-                                        <use href="#icon-check"></use>
-                                    </svg> API Kustom untuk Sistem Legacy</li>
-                                <li><svg width="16" height="16">
-                                        <use href="#icon-check"></use>
-                                    </svg> Pelatihan LLM Mandiri dengan Data Internal</li>
+                                <li><svg width="16" height="16"><use href="#icon-check"></use></svg> Tanpa Batas Pengguna (No Per-User License)</li>
+                                <li><svg width="16" height="16"><use href="#icon-check"></use></svg> Akses Modifikasi Sumber Kode (Code Ownership)</li>
+                                <li><svg width="16" height="16"><use href="#icon-check"></use></svg> API Kustom untuk Sistem Legacy</li>
+                                <li><svg width="16" height="16"><use href="#icon-check"></use></svg> Pelatihan LLM Mandiri dengan Data Internal</li>
                             </ul>
                         </div>
                         <div class="enterprise-action enterprise-action-highlighted">
                             <span class="enterprise-price-label">Biaya Proyek Mulai Dari</span>
                             <span class="price-amount">Rp 369 Juta</span>
-                            <span class="enterprise-price-sublabel">Biaya Implementasi Sekali Bayar (OTC)<br>+ Opsional
-                                20% Annual Maintenance</span>
-                            <a href="#contact" class="btn btn-primary btn-full enterprise-action-cta">Konsultasikan
-                                Arsitektur</a>
+                            <span class="enterprise-price-sublabel">Biaya Implementasi Sekali Bayar (OTC)<br>+ Opsional 20% Annual Maintenance</span>
+                            <a href="#contact" class="btn btn-primary btn-full enterprise-action-cta">Konsultasikan Arsitektur</a>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- Contact Section -->
         <section class="section-padding" id="contact">
             <div class="container contact-wrapper">
                 <div class="contact-info">
                     <span class="section-eyebrow">TAHAP SELANJUTNYA</span>
                     <h2>Lakukan Asesmen Kesiapan AI Bersama Kami</h2>
-                    <p>Apakah alur kerja di perusahaan Anda sudah siap untuk diotomatisasi? Diskusikan tantangan proses
-                        bisnis Anda dengan arsitek solusi kami dalam sesi konsultasi awal yang bebas komitmen.</p>
+                    <p>Diskusikan tantangan proses bisnis Anda dengan arsitek solusi kami dalam sesi konsultasi awal yang bebas komitmen.</p>
                 </div>
-
                 <div class="contact-form-card">
                     <form id="waForm">
                         <div class="form-row">
@@ -701,11 +623,9 @@
                                 <label for="selectedPlan">Fase Implementasi</label>
                                 <select id="selectedPlan" required>
                                     <option value="" disabled selected>Pilih Salah Satu</option>
-                                    <option value="SaaS - Starter/Business">Pilot Skala Kecil (SaaS - Starter/Business)
-                                    </option>
+                                    <option value="SaaS - Starter/Business">Pilot Skala Kecil (SaaS - Starter/Business)</option>
                                     <option value="SaaS - Corporate">Implementasi Penuh (SaaS - Corporate)</option>
-                                    <option value="On-Premise - Enterprise">Kustom Terisolasi (On-Premise - Enterprise)
-                                    </option>
+                                    <option value="On-Premise - Enterprise">Kustom Terisolasi (On-Premise - Enterprise)</option>
                                     <option value="Konsultasi">Konsultasi (Online/Offline)</option>
                                     <option value="Pelatihan">Pelatihan (Online/Offline)</option>
                                     <option value="Asesmen">Asesmen GRATIS (Online)</option>
@@ -725,22 +645,15 @@
                                 <option value="Lainnya">Lainnya (tuliskan di pesan)</option>
                             </select>
                         </div>
-
                         <div class="privacy-notice">
-                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
                             </svg>
                             <div>
                                 <span class="privacy-notice-title">Kepatuhan Privasi Data</span>
-                                <p class="privacy-notice-text">
-                                    Kami berkomitmen penuh menjaga kerahasiaan data perusahaan Anda. Informasi yang
-                                    dikirimkan dienkripsi dan murni digunakan oleh <em>Solution Architect</em> kami
-                                    untuk keperluan kalkulasi asesmen arsitektur tanpa dibagikan ke pihak ketiga.
-                                </p>
+                                <p class="privacy-notice-text">Kami berkomitmen penuh menjaga kerahasiaan data perusahaan Anda.</p>
                             </div>
                         </div>
-
                         <button type="submit" class="btn btn-primary btn-full btn-lg">Jadwalkan via WA</button>
                     </form>
                 </div>
@@ -748,72 +661,112 @@
         </section>
     </main>
 
-   <footer class="footer">
-    <div class="container">
-        <div class="footer-grid">
-            <!-- Kolom 1: Brand -->
-            <div class="footer-brand">
-                <span class="logo-text footer-logo-text">EnergyX <span class="logo-sub">369</span></span>
-                <p class="footer-desc">
-                    Membantu transformasi digital perusahaan kelas Kecil, Menengah dan Enterprise melalui fondasi sistem berbasis AI dan orkestrasi workflow cerdas.
-                </p>
-            </div>
+    <!-- ============================================= -->
+    <!-- FOOTER -->
+    <!-- ============================================= -->
 
-            <!-- Kolom 2: Informasi Edukasi -->
-            <div class="footer-info">
-                <h4 class="footer-heading">Informasi Edukasi</h4>
-                <ul class="footer-contact">
-                    <li><a href="https://energyx.co.id/event/bootcamp-bangun-karyawan-ai-pertama-anda-dalam-2-hari-8/register" class="footer-link-with-arrow">Executive AI Bootcamp ↗</a></li>
-                    <li><a href="https://www.youtube.com/watch?v=is93cRmo3DI" class="footer-link-with-arrow">Webinar Demonstrasi AI</a></li>
-                </ul>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo-text footer-logo-text">EnergyX <span class="logo-sub">369</span></span>
+                    <p class="footer-desc">
+                        Membantu transformasi digital perusahaan kelas Kecil, Menengah dan Enterprise melalui fondasi sistem berbasis AI dan orkestrasi workflow cerdas.
+                    </p>
+                </div>
+                <div class="footer-info">
+                    <h4 class="footer-heading">Informasi Edukasi</h4>
+                    <ul class="footer-contact">
+                        <li><a href="https://energyx.co.id/event/bootcamp-bangun-karyawan-ai-pertama-anda-dalam-2-hari-8/register" class="footer-link-with-arrow">Executive AI Bootcamp ↗</a></li>
+                        <li><a href="https://www.youtube.com/watch?v=is93cRmo3DI" class="footer-link-with-arrow">Webinar Demonstrasi AI</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact-info">
+                    <h4 class="footer-heading">PT. EnergyX 369 Indonesia</h4>
+                    <ul class="footer-contact">
+                        <li><a href="mailto:Info@energyx.co.id">Info@energyx.co.id</a></li>
+                        <li><a href="tel:+6285285586496">+62 852-8558-6496 (WA)</a></li>
+                        <li><a href="http://www.energyx.co.id" target="_blank">www.energyx.co.id</a></li>
+                    </ul>
+                </div>
             </div>
-
-            <!-- Kolom 3: Kontak -->
-            <div class="footer-contact-info">
-                <h4 class="footer-heading">PT. EnergyX 369 Indonesia</h4>
-                <ul class="footer-contact">
-                    <li><a href="mailto:Info@energyx.co.id">Info@energyx.co.id</a></li>
-                    <li><a href="tel:+6285285586496">+62 852-8558-6496 (WA)</a></li>
-                    <li><a href="http://www.energyx.co.id" target="_blank">www.energyx.co.id</a></li>
-                </ul>
+            <div class="footer-bottom">
+                <p>&copy; 2026 PT. EnergyX 369 Indonesia. All rights reserved.</p>
+                <div class="footer-built-on">Built on EnergyX Agentic AI Platform</div>
             </div>
         </div>
+    </footer>
 
-        <div class="footer-bottom">
-            <p>&copy; 2026 PT. EnergyX 369 Indonesia. All rights reserved.</p>
-            <div class="footer-built-on">Built on EnergyX Agentic AI Platform</div>
-        </div>
-    </div>
-</footer>
+    <!-- ============================================= -->
+    <!-- SCRIPTS -->
+    <!-- ============================================= -->
 
     <script>
-        // Mobile Navigation
+        // =============================================
+        // SIDEBAR NAVIGATION
+        // =============================================
+
         const navToggle = document.getElementById('navToggle');
-        const navLinks = document.getElementById('navLinks');
-        navToggle.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-            const isExpanded = navLinks.classList.contains('active');
-            navToggle.setAttribute('aria-expanded', isExpanded);
-            navToggle.classList.toggle('active');
+        const sidebar = document.getElementById('sidebar');
+        const sidebarOverlay = document.getElementById('sidebarOverlay');
+        const sidebarClose = document.getElementById('sidebarClose');
+
+        // Open sidebar
+        navToggle.addEventListener('click', function(e) {
+            e.stopPropagation();
+            sidebar.classList.add('active');
+            sidebarOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            this.classList.add('active');
         });
-        navLinks.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => {
-                navLinks.classList.remove('active');
-                navToggle.classList.remove('active');
-                navToggle.setAttribute('aria-expanded', 'false');
+
+        // Close sidebar
+        function closeSidebar() {
+            sidebar.classList.remove('active');
+            sidebarOverlay.classList.remove('active');
+            document.body.style.overflow = '';
+            navToggle.classList.remove('active');
+        }
+
+        // Close via overlay
+        sidebarOverlay.addEventListener('click', closeSidebar);
+
+        // Close via close button
+        sidebarClose.addEventListener('click', closeSidebar);
+
+        // Close via escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeSidebar();
+            }
+        });
+
+        // Close via link click
+        document.querySelectorAll('.sidebar-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                const targetId = this.getAttribute('href');
+                if (targetId && targetId !== '#') {
+                    e.preventDefault();
+                    closeSidebar();
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        setTimeout(() => {
+                            targetElement.scrollIntoView({
+                                behavior: 'smooth',
+                                block: 'start'
+                            });
+                        }, 300);
+                    }
+                }
             });
         });
 
-        // PWA Registration
-        if ('serviceWorker' in navigator) {
-            navigator.serviceWorker.register('/sw.js')
-                .then(() => console.log('SW registered'))
-                .catch(() => console.log('SW registration failed'));
-        }
+        // =============================================
+        // TAB SWITCHING
+        // =============================================
 
-        // Tab Switching
         document.querySelectorAll('.tab-btn').forEach(btn => {
-            btn.addEventListener('click', function () {
+            btn.addEventListener('click', function() {
                 document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
                 document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
                 this.classList.add('active');
@@ -821,8 +774,11 @@
             });
         });
 
-        // WhatsApp Form
-        document.getElementById('waForm').addEventListener('submit', function (e) {
+        // =============================================
+        // WHATSAPP FORM
+        // =============================================
+
+        document.getElementById('waForm').addEventListener('submit', function(e) {
             e.preventDefault();
             const fullName = document.getElementById('fullName').value.trim();
             const workEmail = document.getElementById('workEmail').value.trim();
@@ -830,16 +786,20 @@
             const selectedPlan = document.getElementById('selectedPlan').value;
             const bottleneck = document.getElementById('bottleneck').value;
 
-            const waTemplate = `Halo Tim EnergyX! 👋\nSaya ingin mengirimkan ringkasan kebutuhan sistem untuk dijadwalkan sesi asesmen:\n\n*Profil Pemohon:*\n👤 Nama: ${fullName}\n💼 Jabatan: ${jobRole}\n📧 Corporate Email: ${workEmail}\n🎯 Skema Diminati: ${selectedPlan}\n\n*Kendala Operasional Utama:*\n${bottleneck}\n\nKapan tim Solution Architect bisa melakukan sesi telekonferensi untuk penjajakan lebih lanjut? Terima kasih.`;
+            const waTemplate =
+                `Halo Tim EnergyX! 👋\nSaya ingin mengirimkan ringkasan kebutuhan sistem untuk dijadwalkan sesi asesmen:\n\n*Profil Pemohon:*\n👤 Nama: ${fullName}\n💼 Jabatan: ${jobRole}\n📧 Corporate Email: ${workEmail}\n🎯 Skema Diminati: ${selectedPlan}\n\n*Kendala Operasional Utama:*\n${bottleneck}\n\nKapan tim Solution Architect bisa melakukan sesi telekonferensi untuk penjajakan lebih lanjut? Terima kasih.`;
 
             const encodedMessage = encodeURIComponent(waTemplate);
             const waURL = `https://wa.me/6285285586496?text=${encodedMessage}`;
             window.open(waURL, '_blank');
         });
 
-        // Smooth Scroll
+        // =============================================
+        // SMOOTH SCROLL
+        // =============================================
+
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
+            anchor.addEventListener('click', function(e) {
                 const targetId = this.getAttribute('href');
                 if (targetId !== '#') {
                     e.preventDefault();
@@ -853,7 +813,18 @@
                 }
             });
         });
+
+        // =============================================
+        // PWA REGISTRATION
+        // =============================================
+
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('/sw.js')
+                .then(() => console.log('SW registered'))
+                .catch(() => console.log('SW registration failed'));
+        }
     </script>
+
 </body>
 
 </html>
