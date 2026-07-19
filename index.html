@@ -133,7 +133,7 @@
     </svg>
 
     <!-- ============================================= -->
-    <!-- HEADER -->
+    <!-- HEADER + SIDEBAR -->
     <!-- ============================================= -->
 
     <header class="header">
@@ -159,10 +159,7 @@
         </nav>
     </header>
 
-    <!-- ============================================= -->
-    <!-- SIDEBAR NAVIGATION - Mobile -->
-    <!-- ============================================= -->
-
+    <!-- Mobile Sidebar -->
     <div class="sidebar-overlay" id="sidebarOverlay"></div>
     <div class="sidebar" id="sidebar">
         <div class="sidebar-header">
@@ -260,7 +257,7 @@
                                 ⚠️ Ditemukan 3 anomali perbedaan nominal⚠️. <br>
                                 Draf catatan koreksi telah disiapkan untuk Anda tinjau.
                             </div>
-                            <span class="chat-label">Rani</span>
+                            <!-- <span class="chat-label">Rani</span> -->
                         </div>
                         <div class="chat-row chat-row-ai">
                             <div class="chat-bubble chat-ai" style="display:flex;align-items:center;gap:0.5rem;">
@@ -703,7 +700,7 @@
 
     <script>
         // =============================================
-        // SIDEBAR NAVIGATION
+        // MOBILE NAVIGATION - SIDEBAR
         // =============================================
 
         const navToggle = document.getElementById('navToggle');
@@ -720,7 +717,7 @@
             this.classList.add('active');
         });
 
-        // Close sidebar
+        // Close sidebar functions
         function closeSidebar() {
             sidebar.classList.remove('active');
             sidebarOverlay.classList.remove('active');
@@ -759,6 +756,24 @@
                     }
                 }
             });
+        });
+
+        // Close via CTA
+        document.querySelector('.sidebar-cta')?.addEventListener('click', function(e) {
+            const targetId = this.getAttribute('href');
+            if (targetId && targetId !== '#') {
+                e.preventDefault();
+                closeSidebar();
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    setTimeout(() => {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }, 300);
+                }
+            }
         });
 
         // =============================================
